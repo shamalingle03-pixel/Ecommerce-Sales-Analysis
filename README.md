@@ -1,6 +1,7 @@
 E-commerce Sales Analysis Using Excel
 
 Project Overview
+
 This project focuses on analyzing e-commerce sales data using Microsoft Excel. The objective is to explore sales performance, identify trends, and generate meaningful business insights through Pivot Tables and an interactive dashboard.
 
 Dataset Description
