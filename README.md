@@ -47,4 +47,5 @@ Key Business Questions
 - Interactive dashboard creation
 
 Conclusion
+
 This project demonstrates practical Excel skills in e-commerce data analysis, Pivot Tables, and dashboard development.
